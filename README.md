@@ -24,6 +24,14 @@ I build end to end: product decisions, React frontends, Laravel backends, schema
 | [ReddRadar.com](https://reddradar.com)                 | Reddit lead monitoring                   | in production      |
 | [Voxana.ai](https://voxana.ai)                         | AI voice agent for childcare centers     | in production      |
 
+## AI-native engineering
+
+I build with coding agents by default, and I treat that as engineering, not autocomplete. Most of the work is making the repo legible to an agent:
+
+- **Rules live in the repo.** Committed `AGENTS.md`, `.ai/rules`, and skill files mean an agent follows project conventions on the first pass, in Claude Code, OpenCode, or whatever I switch to next.
+- **Plans and ADRs before code.** Multi-phase work is written down in `docs/plans` and `docs/decisions`, so a long agent session has a target and a reviewer can follow the reasoning.
+- **Tests decide the outcome.** Pint, PHPStan, and a sharded Pest suite run in CI, so agent-written code ships on the same terms as anything else.
+
 ## Stack
 
 Laravel · Python · React · MySQL · PostgreSQL · Redis · Nginx · Cloudflare · AWS · Docker · GitHub Actions
