@@ -32,6 +32,7 @@ Laravel · Python · React · MySQL · PostgreSQL · Redis · Nginx · Cloudflar
 
 ## Open source
 
+- [**laravel-logs-mcp**](https://github.com/prajwal89/laravel-logs-mcp): safe, paginated MCP access to Laravel logs, so coding agents read bounded, redacted pages instead of a 2 GB dump
 - [**webhook-verifier**](https://github.com/prajwal89/webhook-verifier): verify incoming webhooks in PHP
 - [**lara-click-insights**](https://github.com/prajwal89/lara-click-insights): record impressions and clicks for any Eloquent model
 - [**laravel-share-to**](https://github.com/prajwal89/laravel-share-to): generate and render social share buttons
