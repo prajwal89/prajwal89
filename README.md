@@ -4,6 +4,8 @@
 
 Currently [EliteAI.tools](https://eliteai.tools), an AI tools directory, and [Voxana.ai](https://voxana.ai), AI voice agents for childcare centers.
 
+I build with coding agents daily, in repos kept legible to them: committed rules, plans, ADRs, and tests that gate every change.
+
 Pune, India · [Email](mailto:00prajwal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/prajwal-hallale/) · [Site](https://prajwal-hallale.carrd.co)
 
 ---
@@ -23,14 +25,6 @@ I build end to end: product decisions, React frontends, Laravel backends, schema
 | [BootstrapExamples.com](https://bootstrapexamples.com) | Community Bootstrap component library    | live               |
 | [ReddRadar.com](https://reddradar.com)                 | Reddit lead monitoring                   | in production      |
 | [Voxana.ai](https://voxana.ai)                         | AI voice agent for childcare centers     | in production      |
-
-## AI-native engineering
-
-I build with coding agents by default, and I treat that as engineering, not autocomplete. Most of the work is making the repo legible to an agent:
-
-- **Rules live in the repo.** Committed `AGENTS.md`, `.ai/rules`, and skill files mean an agent follows project conventions on the first pass, in Claude Code, OpenCode, or whatever I switch to next.
-- **Plans and ADRs before code.** Multi-phase work is written down in `docs/plans` and `docs/decisions`, so a long agent session has a target and a reviewer can follow the reasoning.
-- **Tests decide the outcome.** Pint, PHPStan, and a sharded Pest suite run in CI, so agent-written code ships on the same terms as anything else.
 
 ## Stack
 
