@@ -41,3 +41,9 @@ Open to senior or founding engineer roles where I can own a product end to end, 
 ---
 
 <sub>Building since 2016. 20+ side projects along the way, including OnNotes (a notes-sharing platform for my college) and NoobCodes (a code-snippet Chrome extension). Building is how I learn.</sub>
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=prajwal89&hide_border=true)
+
+</div>
